@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini Runner Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="topbar">
+      <div class="title">Mini Runner</div>
+      <div class="controls">
+        <label for="charSelect">Character:</label>
+        <select id="charSelect">
+          <option value="ninja">Ninja</option>
+          <option value="robot">Robot</option>
+          <option value="cat">Cat</option>
+        </select>
+        <button id="startBtn">Start</button>
+        <button id="restartBtn" disabled>Restart</button>
+      </div>
+    </header>
+
+    <main class="game-area" id="gameArea">
+      <div class="scoreboard">
+        <span>Score: </span><span id="score">0</span>
+      </div>
+
+      <div class="ground"></div>
+
+      <!-- Player -->
+      <div id="player" class="player ninja" aria-hidden="true">
+        <!-- CSS character -->
+        <div class="head"></div>
+        <div class="body"></div>
+      </div>
+
+      <!-- Containers for obstacles and coins -->
+      <div id="actors"></div>
+
+      <!-- Overlay -->
+      <div id="overlay" class="overlay hid">
+        <div class="overlay-inner">
+          <h2 id="overlayTitle">Press Start</h2>
+          <p id="overlaySub">Use <strong>Space</strong> or <strong>Up</strong> to jump.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <small>Made with HTML, CSS & JS • Select character then start.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
